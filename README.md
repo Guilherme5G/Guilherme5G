@@ -91,12 +91,13 @@ I build and study **end-to-end ML systems**, from data quality and model evaluat
 ## GitHub Stats
 
 <div align="center">
-  <img width="450px" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Guilherme5G&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&count_private=true&custom_title=Guilherme%27s+Stats&number_format=long&disable_animations=true&show=prs_merged_percentage,prs_reviewed" alt="GitHub statistics" />
+  <img width="450" src="https://github-readme-stats.vercel.app/api?username=Guilherme5G&amp;show_icons=true&amp;theme=calm&amp;rank_icon=github&amp;include_all_commits=true&amp;custom_title=Guilherme%27s+Stats&amp;number_format=long&amp;disable_animations=true&amp;show=prs_merged_percentage,prs_reviewed" alt="Guilherme's GitHub statistics" />
   <br><br>
-  <img width="350px" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Guilherme5G&layout=compact&theme=calm&count_private=true&size_weight=0&count_weight=1&langs_count=4" alt="Repository language statistics" />
+  <img width="350" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme5G&amp;layout=compact&amp;theme=calm&amp;size_weight=0&amp;count_weight=1&amp;langs_count=4" alt="Most used languages across Guilherme's public repositories" />
 </div>
 
-<sub>Language statistics reflect repository composition, not language proficiency.</sub>
+<sub>Language statistics reflect the composition of public repositories.</sub>
+
 
 ## Certificates & Achievements
 
