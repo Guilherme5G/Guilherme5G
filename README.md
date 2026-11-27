@@ -28,6 +28,8 @@
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-000?style=flat-square&logo=scikitlearn&logoColor=F7931E)
 ![NLP](https://img.shields.io/badge/NLP-000?style=flat-square)
 ![TF-IDF](https://img.shields.io/badge/TF--IDF-000?style=flat-square)
+[![RAG](https://img.shields.io/badge/RAG-000?style=flat-square)](https://github.com/AI-Engineer-org/RAG-starter)
+[![CAG](https://img.shields.io/badge/CAG-000?style=flat-square)](https://github.com/AI-Engineer-org/CAG-starter)
 ![LinearSVC](https://img.shields.io/badge/LinearSVC-000?style=flat-square)
 ![Streamlit](https://img.shields.io/badge/Streamlit-000?style=flat-square&logo=streamlit&logoColor=FF4B4B)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-000?style=flat-square&logo=huggingface&logoColor=FFD21E)
