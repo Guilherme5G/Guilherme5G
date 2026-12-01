@@ -93,9 +93,9 @@ I build and study **end-to-end ML systems**, from data quality and model evaluat
 ## GitHub Stats
 
 <div align="center">
-  <img width="450px" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Guilherme5G&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&count_private=true&custom_title=Guilherme%27s%20Stats&number_format=long&disable_animations=true&show=prs_merged_percentage,reviews" alt="GitHub statistics" />
+  <img width="450px" src="https://github-stats-extended.vercel.app/api?username=Guilherme5G&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Guilherme%27s%20Stats" alt="GitHub statistics" />
   <br><br>
-  <img width="350px" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Guilherme5G&layout=compact&theme=calm&count_private=true&size_weight=1&count_weight=0&langs_count=6" alt="Repository language statistics" />
+  <img width="350px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Guilherme5G&layout=compact&theme=calm&langs_count=6" alt="Repository language statistics" />
 </div>
 
 <sub>Language statistics reflect repository composition, not language proficiency.</sub>
